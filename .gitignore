@@ -13,3 +13,5 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+.gh-login.log
+.gh-login.log.err
