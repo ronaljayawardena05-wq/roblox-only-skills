@@ -1,0 +1,14 @@
+Ronal's Roblox Only Skills — provenance and license register
+
+The numbered skills and router are original, independently written instructional text. No upstream skill files, code, art, or other assets are redistributed in this pack. Facts about Roblox APIs and tool behavior are summarized from local references and should be checked against current official documentation before use.
+
+The source set was assembled from the 24 repositories listed in SOURCE-MANIFEST.md plus the local Roblox-Dev-Skills collection. The parent source pack's own manifest identifies some upstream licenses; local checkouts show root license files for most, but not all, repositories. Missing or unclear license status is explicitly marked. No claim is made that this register grants rights to upstream material. If any substantial source wording or asset is later added, verify its exact license and attribution requirements first.
+
+Known upstream status (from the parent manifest or local checkout):
+- MIT stated in parent manifest: RoDesignerAI/roblox-skills; AshExplained/roblox-skills; MintCodes/roblox-dev-skills; MSayib/roblox-dev-skill; kogical/skills.
+- Parent manifest says MIT (check): EL4CTEO/roblox-skills.
+- Parent manifest points to attribution or repository license: justOzy/Roblox-Skills; ishsharm0/roblox-gamesmith; WojciechJelen/roblox-dev-kit; Tinchisop/Roblox-creative-Task-orchestrator; r64dl/roblox-ai-skills (reference only); TabooHarmony/roblox-brain; nonlooped/roblox-suite; flatbedj/roblox-skills; dev-district/awesome-roblox-skills; studio-kits/roblox-agent-skills; xSymbiose/roblox-ui-skills; wedXvgt2 repositories; SaifMHAlrefay repositories; Roblox/roblox-studio-agent-plugin; brockmartin/roblox-game-skill.
+- No repository license was found at root for brockmartin/roblox-game-skill, dev-district/awesome-roblox-skills, flatbedj/roblox-skills, Tinchisop/Roblox-creative-Task-orchestrator, and the wedXvgt2 economy/liveops repositories at inspection time. Inspect nested files and exact license terms before reusing their expression or assets.
+- The downloaded C:\Users\ronal\Downloads\Roblox-Dev-Skills collection had no Git origin recorded; its exact upstream repo and license were not verified.
+
+This is a provenance note, not legal advice.
